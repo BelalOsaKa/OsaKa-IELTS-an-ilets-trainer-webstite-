@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Osaka-IELTS</title>
+<meta name="claude:search" content="An IELTS preparation website. A learner sets their current band in Listening, Reading, Writing and Speaking and a target, then gets a route to it and a day-by-day study plan. It has strategy pages for each skill, vocabulary cards, grammar lessons, short reading and listening practice, a writing desk with checks, a speaking simulator, a mistake log and a mock score tracker. Dark cyberpunk design in red and cyan neon, where four city towers show the bands and a torii gate marks the target. Also known as an IELTS study guide, IELTS planner or band calculator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Chakra+Petch:wght@600;700&family=Orbitron:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><svg viewBox="0 0 48 40" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M3 6q21 7 42 0M9 17h30M15 11v26M33 11v26" stroke="#38d6ff" stroke-opacity=".28" stroke-width="8"/><path d="M3 6q21 7 42 0M9 17h30M15 11v26M33 11v26" stroke="#38d6ff" stroke-width="3.500"/></g></svg><span>OSAKA<b>IELTS</b></span></a>
+  <nav class="scroll" id="nav" aria-label="Sections"></nav>
+</header>
+
+<main id="view" tabindex="-1">
+<noscript><p class="band">This site needs JavaScript to build your plan and run the practice.</p></noscript>
+</main>
+
+<footer class="band foot">
+  <p><b>Osaka-IELTS</b> is an independent study guide from the <a href="https://www.youtube.com/@belal_osaka">Osaka Programming channel</a>. It isn't affiliated with or endorsed by the British Council, IDP or Cambridge, who own IELTS. Band estimates here are for practice only.</p>
+  <p id="saveNote">Your plan, scores and drafts are saved in this browser.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="data-skills.js"></script>
+<script src="data-words.js"></script>
+<script src="data-practice.js"></script>
+<script src="core.js"></script>
+<script src="pages.js"></script>
+<script src="practice.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
